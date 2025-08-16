@@ -1,0 +1,1 @@
+ /Users/mabuqassep/Documents/GitHub/mafraq-cpf/app1/app1/.dart_tool/flutter_build/6f54a9828c96f72e7ecd43b6459a3a6f/native_assets.json: 

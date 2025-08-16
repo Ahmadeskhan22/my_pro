@@ -1,3 +1,4 @@
+import 'package:app1/tasks/onboarding_view.dart';
 import 'package:flutter/material.dart';
 
 import 'tasks/bulb_page.dart';
@@ -16,14 +17,56 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: 'Flutter Demo',
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
+        brightness: Brightness.light,
+          colorScheme: const ColorScheme(
+          brightness: Brightness.light,
+          primary: Color(0xFFFDAC24), // Your primary color (example)
+          primaryContainer: Color(
+            0xFFF5A623,
+          ), // A complementary variant of primary
+          secondary: Color(0xFF00A859), // Vibrant green for accents
+          secondaryContainer: Color(
+            0xFFD0F2C7,
+          ), // A softer, lighter green shade
+          background: Colors.white,
+          surface: Colors.white,
+          error: Colors.red,
+          onPrimary: Colors.white,
+          onSecondary: Colors.white,
+          onSurface: Colors.black,
+          onBackground: Colors.black,
+          onError: Colors.white,
+        ),
+        // … other properties
       ),
       // home: const BulbPage(),
-      home: const PersonalPage(),
+      //home: const PersonalPage(),
+      home: const OnboardingView(),
     );
   }
 }
 
+// theme: ThemeData(
+//         brightness: Brightness.light,
+//         colorScheme: const ColorScheme(
+//           brightness: Brightness.light,
+//           primary: Color(0xFFFDAC24), // Your primary color (example)
+//           primaryContainer: Color(
+//             0xFFF5A623,
+//           ), // A complementary variant of primary
+//           secondary: Color(0xFF00A859), // Vibrant green for accents
+//           secondaryContainer: Color(
+//             0xFFD0F2C7,
+//           ), // A softer, lighter green shade
+//           background: Colors.white,
+//           surface: Colors.white,
+//           error: Colors.red,
+//           onPrimary: Colors.white,
+//           onSecondary: Colors.white,
+//           onSurface: Colors.black,
+//           onBackground: Colors.black,
+//           onError: Colors.white,
+//         ),
 // class MyHomePage extends StatefulWidget {
 //   const MyHomePage({super.key, required this.title});
 
